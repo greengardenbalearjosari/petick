@@ -1,0 +1,307 @@
+<!doctype html>
+<html lang="id" class="h-full">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kebun PETICK - Investasi Properti Kebun Produktif</title>
+
+  <!-- TailwindCSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <style>
+    body { box-sizing: border-box; }
+
+    .gradient-bg {
+        background: linear-gradient(135deg, #22c55e 0%, #16a34a 50%, #f59e0b 100%);
+    }
+
+    .card-hover {
+        transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    .card-hover:hover {
+        transform: translateY(-5px);
+        box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1);
+    }
+
+    .pulse-animation {
+        animation: pulse 2s infinite;
+    }
+
+    @keyframes pulse {
+        0%, 100% { opacity: 1; }
+        50% { opacity: 0.7; }
+    }
+
+    .floating {
+        animation: float 3s ease-in-out infinite;
+    }
+
+    @keyframes float {
+        0%, 100% { transform: translateY(0px); }
+        50% { transform: translateY(-10px); }
+    }
+  </style>
+</head>
+
+<body class="h-full font-sans">
+<div class="min-h-full">
+
+<!-- HERO SECTION -->
+<header class="gradient-bg text-white relative overflow-hidden">
+  <div class="absolute inset-0 opacity-10">
+    <svg class="w-full h-full" viewBox="0 0 100 100" preserveAspectRatio="none">
+      <path d="M0,50 Q25,30 50,50 T100,50 L100,100 L0,100 Z" fill="currentColor" />
+    </svg>
+  </div>
+
+  <div class="relative max-w-7xl mx-auto px-4 py-16 sm:px-6 lg:px-8">
+    <div class="text-center">
+
+      <div class="floating mb-8">
+        <svg class="mx-auto h-24 w-24 text-amber-300" fill="currentColor" viewBox="0 0 24 24">
+          <path d="M12 2L13.09 8.26L20 9L13.09 9.74L12 16L10.91 9.74L4 9L10.91 8.26L12 2Z"/>
+          <circle cx="12" cy="12" r="3" fill="white" opacity="0.8"/>
+        </svg>
+      </div>
+
+      <h1 class="text-4xl md:text-6xl font-bold mb-4">KEBUN PETICK</h1>
+      <p class="text-xl md:text-2xl mb-8 text-green-100">
+        Investasi Kebun Produktif dengan Fasilitas Lengkap
+      </p>
+
+      <div class="mb-8">
+        <span class="inline-block bg-amber-400 text-green-900 px-6 py-2 rounded-full font-semibold text-lg pulse-animation">
+          🌱 Siap Panen • 🏡 Fasilitas Komplit • 📍 Lokasi Strategis
+        </span>
+      </div>
+
+      <a href="#lokasi" class="bg-amber-500 hover:bg-amber-600 text-white font-bold py-4 px-8 rounded-full text-xl transition-all duration-300 transform hover:scale-105 shadow-lg">
+        Kunjungi Sekarang!
+      </a>
+
+    </div>
+  </div>
+</header>
+
+<!-- PROPERTY OVERVIEW -->
+<section class="py-16 bg-white">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+
+    <div class="text-center mb-12">
+      <h2 class="text-3xl font-bold text-gray-900 mb-4">Mengapa Kebun PETICK?</h2>
+      <p class="text-lg text-gray-600">Buah & sayur dari kebun sendiri, rasa dan puasnya jelas berbeda.</p>
+    </div>
+
+    <div class="grid md:grid-cols-3 gap-8">
+
+      <div class="card-hover bg-green-50 p-6 rounded-xl border-2 border-green-200">
+        <div class="text-center">
+          <div class="bg-green-500 w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-4">
+            <svg class="w-8 h-8 text-white" fill="currentColor" viewBox="0 0 24 24">
+              <path d="M12 2C13.1 2 14 2.9 14 4C14 5.1 13.1 6 12 6C10.9 6 10 5.1 10 4C10 2.9 10.9 2 12 2Z"/>
+              <path d="M21 9V7L15 1H5C3.9 1 3 1.9 3 3V21C3 22.1 3.9 23 5 23H19C20.1 23 21 22.1 21 21V9H21Z"/>
+            </svg>
+          </div>
+          <h3 class="text-xl font-semibold text-gray-900 mb-2">Sertifikat Lengkap</h3>
+          <p class="text-gray-600">SHM 1375 m² + Akta Jual Beli 150 m²</p>
+        </div>
+      </div>
+
+      <div class="card-hover bg-amber-50 p-6 rounded-xl border-2 border-amber-200">
+        <div class="text-center">
+          <div class="bg-amber-500 w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-4">
+            <svg class="w-8 h-8 text-white" fill="currentColor" viewBox="0 0 24 24">
+              <path d="M12,2A3,3 0 0,1 15,5V11A3,3 0 0,1 12,14A3,3 0 0,1 9,11V5A3,3 0 0,1 12,2M19,11C19,14.53 16.39,17.44 13,17.93V21H11V17.93C7.61,17.44 5,14.53 5,11H7A5,5 0 0,0 12,16A5,5 0 0,0 17,11H19Z"/>
+            </svg>
+          </div>
+          <h3 class="text-xl font-semibold text-gray-900 mb-2">Lokasi Strategis</h3>
+          <p class="text-gray-600">Hanya 4 menit dari GT Singosari, hadap timur</p>
+        </div>
+      </div>
+
+      <div class="card-hover bg-green-50 p-6 rounded-xl border-2 border-green-200">
+        <div class="text-center">
+          <div class="bg-green-500 w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-4">
+            <svg class="w-8 h-8 text-white" fill="currentColor" viewBox="0 0 24 24">
+              <path d="M17,8C8,10 5.9,16.17 3.82,21.34L5.71,22L6.66,19.7C7.14,19.87 7.64,20 8,20C19,20 22,3 22,3C21,5 14,5.25 9,6.25C4,7.25 2,11.5 2,13.5C2,15.5 3.75,17.25 3.75,17.25C7,8 17,8 17,8Z"/>
+            </svg>
+          </div>
+          <h3 class="text-xl font-semibold text-gray-900 mb-2">Siap Produktif</h3>
+          <p class="text-gray-600">Tanaman buah & sayur siap panen</p>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- GALERI -->
+<section id="galeri" class="py-16 bg-green-50">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+
+    <div class="text-center mb-12">
+      <h2 class="text-3xl font-bold text-gray-900 mb-4">Galeri Kebun PETICK</h2>
+      <p class="text-lg text-gray-600">Foto nyata kebun & kondisi tanaman</p>
+    </div>
+
+    <div class="grid md:grid-cols-3 gap-6">
+
+      <div class="overflow-hidden rounded-xl shadow-lg card-hover">
+        <img src="foto1.jpg" class="w-full h-64 object-cover" alt="Kebun 1">
+      </div>
+
+      <div class="overflow-hidden rounded-xl shadow-lg card-hover">
+        <img src="foto2.jpg" class="w-full h-64 object-cover" alt="Kebun 2">
+      </div>
+
+      <div class="overflow-hidden rounded-xl shadow-lg card-hover">
+        <img src="foto3.jpg" class="w-full h-64 object-cover" alt="Kebun 3">
+      </div>
+
+    </div>
+
+  </div>
+</section>
+
+<!-- TANAMAN -->
+<section class="py-16 bg-white">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+
+    <div class="text-center mb-12">
+      <h2 class="text-3xl font-bold text-gray-900 mb-4">Jenis Tanaman Unggulan</h2>
+      <p class="text-lg text-gray-600">Klik untuk lihat detail</p>
+    </div>
+
+    <div class="grid md:grid-cols-3 gap-8">
+
+      <div onclick="showDetail('durian')" class="p-6 bg-green-50 rounded-xl border border-green-200 cursor-pointer card-hover">
+        <h3 class="text-xl font-semibold">Durian</h3>
+        <p class="text-gray-600">Montong & Musang King</p>
+      </div>
+
+      <div onclick="showDetail('alpukat')" class="p-6 bg-green-50 rounded-xl border border-green-200 cursor-pointer card-hover">
+        <h3 class="text-xl font-semibold">Alpukat</h3>
+        <p class="text-gray-600">Miki • Hass • Kendil</p>
+      </div>
+
+      <div onclick="showDetail('markisa')" class="p-6 bg-green-50 rounded-xl border border-green-200 cursor-pointer card-hover">
+        <h3 class="text-xl font-semibold">Markisa</h3>
+        <p class="text-gray-600">Manis Segar</p>
+      </div>
+
+    </div>
+
+  </div>
+</section>
+
+<!-- MODAL -->
+<div id="plant-modal"
+     class="fixed inset-0 bg-black bg-opacity-60 hidden items-center justify-center z-50">
+
+  <div class="bg-white w-11/12 md:w-1/2 rounded-2xl p-8 shadow-xl relative">
+    <button onclick="closeModal()" class="absolute top-3 right-3 text-gray-600 text-2xl">&times;</button>
+
+    <div class="text-center">
+      <div id="plant-icon" class="text-6xl mb-4"></div>
+      <h3 id="plant-name" class="text-3xl font-bold mb-2"></h3>
+      <p id="plant-description" class="text-lg text-gray-600"></p>
+    </div>
+  </div>
+
+</div>
+
+<!-- LOKASI -->
+<section id="lokasi" class="py-16 bg-green-100">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+
+    <h2 class="text-3xl font-bold text-center text-gray-900 mb-8">Lokasi Kebun PETICK</h2>
+
+    <div class="grid md:grid-cols-2 gap-8">
+
+      <div>
+        <h3 class="text-xl font-semibold mb-4">Alamat:</h3>
+        <p class="text-gray-700 text-lg">
+          Jl. Satrya 200. RT01 – RW02<br>
+Kelurahan BaleArjosari,<br> Kecamatan Blimbing
+Malang 65126<br>
+          Malang, Jawa Timur
+        </p>
+
+        <ul class="mt-6 space-y-2 text-gray-700">
+          <li>🚗 4 menit dari GT Singosari</li>
+          <li>📍 Hadap Timur</li>
+          <li>💧 Akses air sumur & pompa</li>
+          <li>🌿 Pohon buah produktif</li>
+        </ul>
+      </div>
+
+      <div class="rounded-xl overflow-hidden shadow-lg">
+        <iframe
+          src="https://www.google.com/maps/embed?pb=!1m18..."
+          width="100%" height="350" style="border:0;" allowfullscreen="" loading="lazy">
+        </iframe>
+      </div>
+
+    </div>
+
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="bg-green-700 text-white py-10">
+  <div class="max-w-7xl mx-auto px-4 text-center">
+    <h3 class="text-2xl font-bold mb-3">Kebun PETICK</h3>
+    <p>Investasi kebun produktif dengan lokasi strategis</p>
+
+    <div class="mt-6">
+      <p>📞 Kontak WhatsApp:</p>
+      <a href="https://wa.me/6281234567890"
+         class="text-amber-300 font-semibold text-lg">
+        0812-3456-7890
+      </a>
+    </div>
+
+    <p class="mt-8 text-green-200">&copy; 2025 Kebun PETICK. All rights reserved.</p>
+  </div>
+</footer>
+
+</div> <!-- END WRAPPER -->
+
+<!-- JAVASCRIPT -->
+<script>
+function showDetail(type) {
+  const data = {
+    durian: {
+      icon: "🥭",
+      name: "Durian",
+      desc: "Durian Montong & Musang King yang sangat produktif."
+    },
+    alpukat: {
+      icon: "🥑",
+      name: "Alpukat",
+      desc: "Alpukat Miki, Hass, dan Kendil — rasa creamy & daging tebal."
+    },
+    markisa: {
+      icon: "🍇",
+      name: "Markisa",
+      desc: "Markisa unggul dengan rasa manis segar."
+    }
+  };
+
+  document.getElementById("plant-icon").textContent = data[type].icon;
+  document.getElementById("plant-name").textContent = data[type].name;
+  document.getElementById("plant-description").textContent = data[type].desc;
+
+  document.getElementById("plant-modal").classList.remove("hidden");
+  document.getElementById("plant-modal").classList.add("flex");
+}
+
+function closeModal() {
+  document.getElementById("plant-modal").classList.add("hidden");
+  document.getElementById("plant-modal").classList.remove("flex");
+}
+</script>
+
+</body>
+</html>
